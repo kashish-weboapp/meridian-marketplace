@@ -1,0 +1,15 @@
+{
+  "name": "meridian-marketplace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A MERN multi-vendor marketplace",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
